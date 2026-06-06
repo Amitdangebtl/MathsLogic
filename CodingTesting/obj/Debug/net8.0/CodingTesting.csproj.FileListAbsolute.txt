@@ -1,0 +1,14 @@
+C:\Users\Admin\source\repos\CodingTesting\CodingTesting\bin\Debug\net8.0\CodingTesting.exe
+C:\Users\Admin\source\repos\CodingTesting\CodingTesting\bin\Debug\net8.0\CodingTesting.deps.json
+C:\Users\Admin\source\repos\CodingTesting\CodingTesting\bin\Debug\net8.0\CodingTesting.runtimeconfig.json
+C:\Users\Admin\source\repos\CodingTesting\CodingTesting\bin\Debug\net8.0\CodingTesting.dll
+C:\Users\Admin\source\repos\CodingTesting\CodingTesting\bin\Debug\net8.0\CodingTesting.pdb
+C:\Users\Admin\source\repos\CodingTesting\CodingTesting\obj\Debug\net8.0\CodingTesting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\CodingTesting\CodingTesting\obj\Debug\net8.0\CodingTesting.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\CodingTesting\CodingTesting\obj\Debug\net8.0\CodingTesting.AssemblyInfo.cs
+C:\Users\Admin\source\repos\CodingTesting\CodingTesting\obj\Debug\net8.0\CodingTesting.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\CodingTesting\CodingTesting\obj\Debug\net8.0\CodingTesting.dll
+C:\Users\Admin\source\repos\CodingTesting\CodingTesting\obj\Debug\net8.0\refint\CodingTesting.dll
+C:\Users\Admin\source\repos\CodingTesting\CodingTesting\obj\Debug\net8.0\CodingTesting.pdb
+C:\Users\Admin\source\repos\CodingTesting\CodingTesting\obj\Debug\net8.0\CodingTesting.genruntimeconfig.cache
+C:\Users\Admin\source\repos\CodingTesting\CodingTesting\obj\Debug\net8.0\ref\CodingTesting.dll
